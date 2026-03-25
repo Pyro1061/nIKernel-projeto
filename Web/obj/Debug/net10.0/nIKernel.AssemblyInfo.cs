@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("nIKernel")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d11d320f8dd22977e296b6feb7b49b2d0ef18e3c")]
 [assembly: System.Reflection.AssemblyProductAttribute("nIKernel")]
 [assembly: System.Reflection.AssemblyTitleAttribute("nIKernel")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
