@@ -28,8 +28,8 @@ namespace nIKernel.Repositories
             return await db.QueryAsync(sql);
         }
 
-        // Apaga o registro da sessãi, forçando o usuário a logar novamente
-        public async Task DesconectarAsync(int id)
+        // Apaga o registro da sessão, forçando o usuário a logar novamente
+        public async Task DeletarSessaoAsync(int id)
         {
             using var db = new SqlConnection(_connectionString);
             string sql = "DELETE FROM TB_UCN_USUARIOS_CONECTADOS WHERE UCN_ID = @Id";

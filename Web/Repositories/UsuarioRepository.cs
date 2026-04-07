@@ -89,7 +89,7 @@ namespace nIKernel.Repositories
         public async Task<IEnumerable<UsuarioModel>> ListarTodosAsync()
         {
             using var db = new SqlConnection(_connectionString);
-            string slq = @"SELECT U.L*, P.PEF_DSC as PerfilDescricao FROM TB_USU_USUARIOS U 
+            string slq = @"SELECT U.*, P.PEF_DSC as PerfilDescricao FROM TB_USU_USUARIOS U 
             INNER JOIN TB_PEF_PERFIL P ON U.PRF_ID = P.PRF_ID ORDER BY U.USU_NAM";
             return await db.QueryAsync<UsuarioModel>(slq);
         }
